@@ -1,0 +1,20 @@
+[project]
+name = "modern-python-week1"
+version = "0.1.0"
+description = "Week 1: uv project, Python 3.15 features, Ruff and a pre-commit hook"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = []
+
+[dependency-groups]
+dev = [
+    "ruff>=0.17",
+    "pre-commit>=4.0",
+]
+
+[tool.ruff]
+line-length = 88
+target-version = "py314"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
